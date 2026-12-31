@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+torch>=2.4
+torchvision>=0.19
+open_clip_torch>=2.26
+soundfile>=0.12
+kokoro>=0.9.4
+Pillow>=10
+faster-whisper>=1.1,<2

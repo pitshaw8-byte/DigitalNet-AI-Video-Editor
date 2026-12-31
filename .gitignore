@@ -1,0 +1,14 @@
+projects/
+runtime-local/
+assets/face_landmarker.task
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+*.log
+*.mp4
+*.wav
+*.mp3
+*.srt
+*.pem
+*.key
